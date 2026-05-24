@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Cookie files - contain session data
+*.cookies.json
+.s1_cookies.json
